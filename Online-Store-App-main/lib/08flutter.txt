@@ -1,0 +1,24 @@
+navigation widget:
+-------------------
+1. Navigation widget is the predefined inbuilt class used to navigate from one screen to another screen
+ 2.navigation class contains:
+ push()
+ pop()
+ pushNamed()
+
+
+   push():
+   ------
+   push() is the parameterized function that will except another function 
+   it is used to navigate one screen to another in forward direction.(to make forward direction here we need to call MaterialPageRoute)
+
+   pop():
+   ------
+   pop() is the parameterized function that will except another function as a parameter(Build context)
+   it is used to navigate one screen to another screen in backward direction based on build context
+
+
+   pushNamed():
+   -----------
+   pushNamed() is the predefined inbuilt function that will except build context,route name as a parameters.
+   pushNamed() is only used when we are navigating based on route pathv
